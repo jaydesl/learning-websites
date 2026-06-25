@@ -1,4 +1,4 @@
-# First
+# Quickstart
 
 <!-- TODO: Add front matter with title, description, icon, and status: new
      See: https://squidfunk.github.io/mkdocs-material/reference/#setting-the-page-status -->
@@ -8,8 +8,11 @@ Get DinoSoft installed and run your first analysis in under five minutes.
 <!-- TODO: Convert the prerequisites below into an admonition: !!! note "Prerequisites"
      See: https://squidfunk.github.io/mkdocs-material/reference/admonitions/ -->
 
-Prerequisites: You need Python 3.10 or later. Check your version with
-`python --version`.
+!!! note "Prerequisites"
+
+    You need **Python 3.10** or later. Check your version with:
+
+    `python --version`
 
 ## 1. Install DinoSoft
 
